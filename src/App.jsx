@@ -2,7 +2,8 @@ function App() {
   return (
     <main>
       <section id="about" className="hero">
-        <h1>Felix</h1>
+        <h1>Portfolio</h1>
+        <p className="hero-subtitle">Felix</p>
       </section>
 
       <section id="skills">
